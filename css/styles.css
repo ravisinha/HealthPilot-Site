@@ -107,12 +107,18 @@ main { flex: 1; }
 .badges {
   display: flex;
   flex-wrap: wrap;
+  align-items: flex-start;
   gap: 12px;
 }
+.badge-item { display: block; }
 .badges img { height: 52px; width: auto; }
 
+a.badge-item { border-radius: 9px; transition: opacity 0.15s ease; }
+a.badge-item:hover { opacity: 0.85; }
+a.badge-item:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; }
+
 .coming-soon {
-  margin: 12px 0 0;
+  margin: 8px 0 0;
   font-size: 0.875rem;
   color: var(--muted);
 }
