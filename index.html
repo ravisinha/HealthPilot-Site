@@ -36,16 +36,22 @@
       <p class="lede">Bring your reports and prescriptions out of WhatsApp, email and paper files into one secure app, ready when you need them.</p>
 
       <!--
-        STORE LINKS: when the apps go live, wrap each badge in its store link, e.g.
-        <a href="https://apps.apple.com/...">  <img ...app-store-badge.svg ...>  </a>
-        <a href="https://play.google.com/store/apps/details?id=...">  <img ...google-play-badge.png ...>  </a>
-        then delete the "Coming soon" line below.
+        APP STORE LINK: when the iPhone app goes live, replace the <div class="badge-item">
+        that holds the Apple badge with:
+        <a class="badge-item" href="https://apps.apple.com/...">
+          <img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="156" height="52">
+        </a>
+        This also removes the "Coming soon" line.
       -->
       <div class="badges">
-        <img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="156" height="52">
-        <img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="175" height="52">
+        <div class="badge-item">
+          <img src="/assets/app-store-badge.svg" alt="Download on the App Store, coming soon" width="156" height="52">
+          <p class="coming-soon" aria-hidden="true">Coming soon</p>
+        </div>
+        <a class="badge-item" href="https://play.google.com/store/apps/details?id=com.authiko.healthpilot">
+          <img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="175" height="52">
+        </a>
       </div>
-      <p class="coming-soon">Coming soon</p>
     </div>
 
     <div class="phone">
